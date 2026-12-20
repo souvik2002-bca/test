@@ -1,0 +1,73 @@
+{
+  "architecture_summary": "React 18 application built with Vite and TypeScript, using client-side state management (useState) for authentication and task tracking. The app conditionally renders LoginForm for unauthenticated users and DashboardPage upon successful login. Forms rely on native HTML input types with custom validation via utility functions (validateEmail, validatePassword). No external routing library or backend API integration is configured.",
+  "key_components": [
+    "App",
+    "LoginForm",
+    "DashboardPage",
+    "validateEmail",
+    "validatePassword"
+  ],
+  "user_flows": [
+    {
+      "name": "Authentication Flow",
+      "steps": [
+        "User navigates to application root",
+        "Enter email in email input",
+        "Enter password in password input",
+        "Submit login form",
+        "Validation validates email and password",
+        "Successful login renders DashboardPage"
+      ],
+      "routes": []
+    },
+    {
+      "name": "Task Management Flow",
+      "steps": [
+        "User sees DashboardPage with welcome header",
+        "Enter task in input field",
+        "Submit form via onSubmit addTask",
+        "Task added to list if not empty",
+        "Input clears for next entry"
+      ],
+      "routes": []
+    }
+  ],
+  "forms_and_validation": [
+    {
+      "file": "src/components/LoginForm.tsx",
+      "fields": [
+        "email",
+        "password"
+      ],
+      "rules": [
+        "Email is required",
+        "Enter a valid email address",
+        "Password is required",
+        "Password must be at least 6 characters"
+      ]
+    },
+    {
+      "file": "src/pages/DashboardPage.tsx",
+      "fields": [
+        "task"
+      ],
+      "rules": [
+        "Task must not be empty"
+      ]
+    }
+  ],
+  "api_interactions": [],
+  "edge_cases": [
+    "Empty email submission displays 'Email is required' error",
+    "Invalid email format displays 'Enter a valid email address' error",
+    "Empty password submission displays 'Password is required' error",
+    "Password shorter than 6 characters displays 'Password must be at least 6 characters' error",
+    "Submitting empty task in Dashboard form does nothing (silent return)",
+    "Unauthenticated user sees LoginForm; authenticated user sees DashboardPage"
+  ],
+  "needs_clarification": [
+    "No routing library configured; navigation is handled via client-side state (userEmail) rather than URL routes",
+    "Backend API base URL not configured; all state is client-side only",
+    "Authentication mechanism (e.g., token storage, session management) not specified in provided source code"
+  ]
+}

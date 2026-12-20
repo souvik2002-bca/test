@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>AI Frontend Test Report - Sample Demo Frontend</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 28px; background: #0f172a; color: #e2e8f0; }
+  .header { background: #1e293b; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: #1e293b; padding: 18px; border-radius: 10px; border: 1px solid #334155; }
+  .passed, .PASSED { color: #4ade80; }
+  .failed, .FAILED { color: #f87171; }
+  .skipped { color: #fbbf24; }
+  .err { color: #fca5a5; font-size: 13px; }
+  a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>AI FRONTEND TEST REPORT</h1>
+    <p><strong>Project:</strong> Sample Demo Frontend (sample-demo)</p>
+    <p><strong>Path:</strong> .</p>
+    <p><strong>Framework:</strong> react | <strong>Browser:</strong> chromium (headless=false)</p>
+    <p><strong>Executed:</strong> 2026-12-20T06:31:24.086Z</p>
+    <h2>Overall: <span class="PASSED">PASSED</span> (6/6 passed, 0 failed, 0 skipped in 16.77s)</h2>
+  </div>
+  <div class="grid">
+    
+      <div class="card">
+        <h3>UNIT Tests</h3>
+        <p>Status: <strong class="passed">PASSED</strong></p>
+        <p>Total: 2 | Passed: 2 | Failed: 0 | Skipped: 0</p>
+        <p>Duration: 3.38s</p>
+        
+        <a href="unit/index.html">Open unit report &rarr;</a>
+      </div>
+
+      <div class="card">
+        <h3>INTEGRATION Tests</h3>
+        <p>Status: <strong class="passed">PASSED</strong></p>
+        <p>Total: 2 | Passed: 2 | Failed: 0 | Skipped: 0</p>
+        <p>Duration: 3.54s</p>
+        
+        <a href="integration/index.html">Open integration report &rarr;</a>
+      </div>
+
+      <div class="card">
+        <h3>E2E Tests</h3>
+        <p>Status: <strong class="passed">PASSED</strong></p>
+        <p>Total: 2 | Passed: 2 | Failed: 0 | Skipped: 0</p>
+        <p>Duration: 9.85s</p>
+        
+        <a href="e2e/html/index.html">Open e2e report &rarr;</a>
+      </div>
+  </div>
+</body>
+</html>

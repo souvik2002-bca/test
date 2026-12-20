@@ -1,0 +1,49 @@
+{
+  "projectId": "testproject",
+  "projectName": "testproject",
+  "projectPath": "G:\\Ai power Automation tool testing  Automation\\testproject",
+  "framework": "react",
+  "executedAt": "2026-12-20T08:20:21.416Z",
+  "browser": "chromium",
+  "headless": false,
+  "categories": [
+    {
+      "category": "unit",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 2452,
+      "status": "passed",
+      "reportPath": "G:\\Ai power Automation tool testing  Automation\\test\\projects\\testproject\\reports\\unit\\unit-results.json"
+    },
+    {
+      "category": "integration",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 3561,
+      "status": "passed",
+      "reportPath": "G:\\Ai power Automation tool testing  Automation\\test\\projects\\testproject\\reports\\integration\\integration-results.json"
+    },
+    {
+      "category": "e2e",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 11507,
+      "status": "passed",
+      "reportPath": "G:\\Ai power Automation tool testing  Automation\\test\\projects\\testproject\\reports\\e2e\\cucumber-report.json"
+    }
+  ],
+  "overall": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 17520,
+    "status": "PASSED"
+  }
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "sample-login-page;user-submits-valid-email",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "User submits valid email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2111579000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user opens the sample login page",
+            "match": {
+              "location": "projects\\sample-demo\\steps\\login.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 285412800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "the user enters \"qa@example.com\" into the email field",
+            "match": {
+              "location": "projects\\sample-demo\\steps\\login.steps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 179433099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "clicks the login button",
+            "match": {
+              "location": "projects\\sample-demo\\steps\\login.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 193649200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "the status message should show \"Welcome, qa@example.com\"",
+            "match": {
+              "location": "projects\\sample-demo\\steps\\login.steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10150299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 996820400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "sample-login-page;user-submits-empty-email",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "User submits empty email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1285126199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "the user opens the sample login page",
+            "match": {
+              "location": "projects\\sample-demo\\steps\\login.steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 382291199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "the user clicks the login button",
+            "match": {
+              "location": "projects\\sample-demo\\steps\\login.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 246483400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the status message should show \"Email is required\"",
+            "match": {
+              "location": "projects\\sample-demo\\steps\\login.steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6128499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 786143000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "sample-login-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Sample Login Page",
+    "tags": [],
+    "uri": "projects\\sample-demo\\features\\login.feature"
+  }
+]

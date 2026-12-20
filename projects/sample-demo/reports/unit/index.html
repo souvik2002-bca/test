@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>UNIT Test Report</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; background: #0f172a; color: #e2e8f0; }
+  h1 { margin-bottom: 8px; }
+  .stats { display: flex; gap: 16px; margin-bottom: 20px; }
+  .card { background: #1e293b; padding: 12px 18px; border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 8px; overflow: hidden; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid #334155; text-align: left; vertical-align: top; }
+  th { background: #334155; }
+  .badge { padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+  .pass { background: #14532d; color: #86efac; }
+  .fail { background: #7f1d1d; color: #fca5a5; }
+  .skip { background: #78350f; color: #fde68a; }
+  .err { margin: 0; white-space: pre-wrap; color: #fca5a5; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>UNIT Test Report</h1>
+  <div class="stats">
+    <div class="card">Total: <strong>2</strong></div>
+    <div class="card">Passed: <strong>2</strong></div>
+    <div class="card">Failed: <strong>0</strong></div>
+    <div class="card">Skipped: <strong>0</strong></div>
+  </div>
+  <table>
+    <thead><tr><th>Suite</th><th>Test</th><th>Status</th><th>Duration</th><th>Details</th></tr></thead>
+    <tbody>
+        <tr>
+          <td>formatCurrency.test.ts</td>
+          <td>formatCurrency formats positive integers with two decimals</td>
+          <td><span class="badge pass">PASSED</span></td>
+          <td>2 ms</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>formatCurrency.test.ts</td>
+          <td>formatCurrency formats zero correctly</td>
+          <td><span class="badge pass">PASSED</span></td>
+          <td>0 ms</td>
+          <td></td>
+        </tr></tbody>
+  </table>
+</body>
+</html>

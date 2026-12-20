@@ -1,0 +1,10 @@
+{
+  "projectId": "sample-demo",
+  "name": "Sample Demo Frontend",
+  "projectPath": ".",
+  "framework": "react",
+  "language": "typescript",
+  "packageManager": "npm",
+  "baseUrl": "data:text/html;charset=utf-8,%3Chtml%3E%3Chead%3E%3Ctitle%3ESample%20Login%3C%2Ftitle%3E%3C%2Fhead%3E%3Cbody%3E%3Ch1%3ESign%20In%3C%2Fh1%3E%3Cform%20id%3D%22login-form%22%3E%3Clabel%20for%3D%22email%22%3EEmail%3C%2Flabel%3E%3Cinput%20id%3D%22email%22%20type%3D%22email%22%20placeholder%3D%22you%40example.com%22%20%2F%3E%3Cbutton%20type%3D%22submit%22%3ELogin%3C%2Fbutton%3E%3C%2Fform%3E%3Cp%20id%3D%22status%22%3E%3C%2Fp%3E%3Cscript%3Edocument.getElementById(%27login-form%27).addEventListener(%27submit%27%2C(e)%3D%3E%7Be.preventDefault()%3Bconst%20v%3Ddocument.getElementById(%27email%27).value%3Bdocument.getElementById(%27status%27).textContent%3Dv%3F%27Welcome%2C%20%27%2Bv%3A%27Email%20is%20required%27%3B%7D)%3B%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E",
+  "headless": false
+}

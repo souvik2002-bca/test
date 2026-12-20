@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & secrets
+.env
+*.env.local
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Generated test outputs & reports (project-specific runtime artifacts)
+test/projects/
+test/reports/
+playwright-report/
+test-results/
+blob-report/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

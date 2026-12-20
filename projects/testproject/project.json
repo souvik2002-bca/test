@@ -1,0 +1,21 @@
+{
+  "projectId": "testproject",
+  "name": "testproject",
+  "projectPath": "G:\\Ai power Automation tool testing  Automation\\testproject",
+  "framework": "react",
+  "language": "typescript",
+  "packageManager": "npm",
+  "baseUrl": "http://localhost:5179",
+  "installCommand": "npm install",
+  "autoInstall": false,
+  "startCommand": "npm run dev",
+  "backendPath": null,
+  "backendUrl": null,
+  "backendStartCommand": null,
+  "readyTimeoutMs": 45000,
+  "headless": false,
+  "authRequired": false,
+  "aliases": {
+    "@": "src"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "project_id": "testproject",
+  "items": [
+    {
+      "id": "TP-001",
+      "feature": "validateEmail utility",
+      "module_or_component": "validators",
+      "test_type": "unit",
+      "objective": "Verify validateEmail returns 'Email is required' for empty input, 'Enter a valid email address' for invalid format, and null for valid email",
+      "preconditions": [
+        "Validator function is imported and executed in test environment"
+      ],
+      "test_data": [
+        "",
+        "invalid-email",
+        "valid@example.com"
+      ],
+      "expected_result": "Empty string returns 'Email is required'; invalid format returns 'Enter a valid email address'; valid format returns null",
+      "priority": "high",
+      "source_files": [
+        "src/utils/validators.ts"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-002",
+      "feature": "validatePassword utility",
+      "module_or_component": "validators",
+      "test_type": "unit",
+      "objective": "Verify validatePassword returns 'Password is required' for empty input, 'Password must be at least 6 characters' for short password, and null for valid password",
+      "preconditions": [
+        "Validator function is imported and executed in test environment"
+      ],
+      "test_data": [
+        "",
+        "short",
+        "password123"
+      ],
+      "expected_result": "Empty returns 'Password is required'; length < 6 returns 'Password must be at least 6 characters'; >= 6 returns null",
+      "priority": "high",
+      "source_files": [
+        "src/utils/validators.ts"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-003",
+      "feature": "LoginForm validation - empty email",
+      "module_or_component": "LoginForm",
+      "test_type": "integration",
+      "objective": "Verify submitting LoginForm with empty email displays 'Email is required' error message and halts submission",
+      "preconditions": [
+        "LoginForm component is mounted",
+        "Email state is empty",
+        "Error state is null initially"
+      ],
+      "test_data": [
+        "Email input empty",
+        "Password any valid value (\u22656 chars)"
+      ],
+      "expected_result": "Error paragraph with role='alert' displays 'Email is required'; form submission is prevented; no onSuccess callback fired",
+      "priority": "high",
+      "source_files": [
+        "src/components/LoginForm.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-004",
+      "feature": "LoginForm validation - invalid email format",
+      "module_or_component": "LoginForm",
+      "test_type": "integration",
+      "objective": "Verify submitting LoginForm with invalid email format displays 'Enter a valid email address' error message and halts submission",
+      "preconditions": [
+        "LoginForm component is mounted",
+        "Email state contains invalid format (e.g., 'user@example')"
+      ],
+      "test_data": [
+        "user@example",
+        "valid password (\u22656 chars)"
+      ],
+      "expected_result": "Error paragraph displays 'Enter a valid email address'; form submission is halted; onSuccess not called",
+      "priority": "high",
+      "source_files": [
+        "src/components/LoginForm.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-005",
+      "feature": "LoginForm validation - empty password",
+      "module_or_component": "LoginForm",
+      "test_type": "integration",
+      "objective": "Verify submitting LoginForm with empty password displays 'Password is required' error message and halts submission",
+      "preconditions": [
+        "LoginForm component is mounted",
+        "Password state is empty",
+        "Email state is valid"
+      ],
+      "test_data": [
+        "valid email format",
+        "Password input empty"
+      ],
+      "expected_result": "Error paragraph displays 'Password is required'; form submission is halted; onSuccess not called",
+      "priority": "high",
+      "source_files": [
+        "src/components/LoginForm.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-006",
+      "feature": "LoginForm validation - short password",
+      "module_or_component": "LoginForm",
+      "test_type": "integration",
+      "objective": "Verify submitting LoginForm with password shorter than 6 characters displays 'Password must be at least 6 characters' error message and halts submission",
+      "preconditions": [
+        "LoginForm component is mounted",
+        "Password state contains < 6 characters"
+      ],
+      "test_data": [
+        "short",
+        "valid email format"
+      ],
+      "expected_result": "Error paragraph displays 'Password must be at least 6 characters'; form submission is halted; onSuccess not called",
+      "priority": "high",
+      "source_files": [
+        "src/components/LoginForm.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-007",
+      "feature": "LoginForm successful submission",
+      "module_or_component": "LoginForm",
+      "test_type": "integration",
+      "objective": "Verify successful login form submission triggers onSuccess callback with trimmed email and clears error state",
+      "preconditions": [
+        "LoginForm component is mounted",
+        "Email and password are valid",
+        "Parent onSuccess handler is provided"
+      ],
+      "test_data": [
+        "valid email@example.com",
+        "valid password (\u22656 chars)"
+      ],
+      "expected_result": "Error state set to null, onSuccess callback called with trimmed email, form submits successfully, userEmail state updated in parent App",
+      "priority": "high",
+      "source_files": [
+        "src/components/LoginForm.tsx",
+        "src/App.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-008",
+      "feature": "DashboardPage - empty task submission",
+      "module_or_component": "DashboardPage",
+      "test_type": "integration",
+      "objective": "Verify submitting Dashboard task form with empty task does not add to list and input remains cleared (silent return per code)",
+      "preconditions": [
+        "DashboardPage component is mounted with userEmail prop",
+        "newTask state is empty",
+        "Tasks list initially populated with default tasks"
+      ],
+      "test_data": [
+        "Enter empty string in task input",
+        "Submit form"
+      ],
+      "expected_result": "Form submits but no new task added to ul list; input value remains empty; no error displayed; function returns early silently",
+      "priority": "high",
+      "source_files": [
+        "src/pages/DashboardPage.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-009",
+      "feature": "DashboardPage - valid task addition",
+      "module_or_component": "DashboardPage",
+      "test_type": "integration",
+      "objective": "Verify submitting Dashboard task form with non-empty task adds task to list and clears input field",
+      "preconditions": [
+        "DashboardPage component is mounted with userEmail prop",
+        "newTask state has valid text",
+        "Form is valid"
+      ],
+      "test_data": [
+        "Enter 'Write documentation' in task input",
+        "Submit form"
+      ],
+      "expected_result": "New task 'Write documentation' appears in ul list below form; input field clears; task count increases by one",
+      "priority": "high",
+      "source_files": [
+        "src/pages/DashboardPage.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-010",
+      "feature": "App authentication state routing",
+      "module_or_component": "App",
+      "test_type": "integration",
+      "objective": "Verify unauthenticated state renders LoginForm; authenticated state (userEmail set) renders DashboardPage with welcome header and Sign Out button",
+      "preconditions": [
+        "App component mounts",
+        "userEmail state is initially null",
+        "LoginForm onSuccess handler sets userEmail"
+      ],
+      "test_data": [
+        "Initial mount: userEmail=null",
+        "After login: userEmail='test@example.com'"
+      ],
+      "expected_result": "When userEmail is null, App renders LoginForm; when userEmail has value, App renders DashboardPage with header 'Welcome, test@example.com' and Sign Out button present",
+      "priority": "high",
+      "source_files": [
+        "src/App.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-011",
+      "feature": "DashboardPage welcome header",
+      "module_or_component": "DashboardPage",
+      "test_type": "integration",
+      "objective": "Verify header h1 displays 'Welcome, {userEmail}' based on userEmail prop",
+      "preconditions": [
+        "DashboardPage component mounted with userEmail prop set to known value"
+      ],
+      "test_data": [
+        "userEmail='John Doe'"
+      ],
+      "expected_result": "Header h1 element displays 'Welcome, John Doe'",
+      "priority": "medium",
+      "source_files": [
+        "src/pages/DashboardPage.tsx"
+      ],
+      "needs_review": false
+    },
+    {
+      "id": "TP-012",
+      "feature": "DashboardPage sign out functionality",
+      "module_or_component": "DashboardPage",
+      "test_type": "integration",
+      "objective": "Verify clicking Sign Out button triggers onLogout prop, which sets userEmail to null in parent App, causing re-render to LoginForm",
+      "preconditions": [
+        "DashboardPage is mounted with onLogout prop and userEmail prop",
+        "User clicks Sign Out button"
+      ],
+      "test_data": [
+        "Click Sign Out button on DashboardPage"
+      ],
+      "expected_result": "onLogout callback executed, userEmail set to null in App, DashboardPage unmounts, LoginForm re-renders and becomes visible to unauthenticated user",
+      "priority": "medium",
+      "source_files": [
+        "src/components/LoginForm.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/App.tsx"
+      ],
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "scan": {
+    "project_root": "G:\\Ai power Automation tool testing  Automation\\testproject",
+    "source_dir": "src",
+    "total_files_scanned": 11,
+    "skipped_files_count": 2480,
+    "files": [
+      {
+        "relative_path": ".gitkeep",
+        "extension": "",
+        "size_bytes": 0,
+        "kind": "other"
+      },
+      {
+        "relative_path": "index.html",
+        "extension": ".html",
+        "size_bytes": 302,
+        "kind": "other"
+      },
+      {
+        "relative_path": "package-lock.json",
+        "extension": ".json",
+        "size_bytes": 62759,
+        "kind": "config"
+      },
+      {
+        "relative_path": "package.json",
+        "extension": ".json",
+        "size_bytes": 437,
+        "kind": "config"
+      },
+      {
+        "relative_path": "src/App.tsx",
+        "extension": ".tsx",
+        "size_bytes": 478,
+        "kind": "code"
+      },
+      {
+        "relative_path": "src/components/LoginForm.tsx",
+        "extension": ".tsx",
+        "size_bytes": 1600,
+        "kind": "code"
+      },
+      {
+        "relative_path": "src/main.tsx",
+        "extension": ".tsx",
+        "size_bytes": 218,
+        "kind": "code"
+      },
+      {
+        "relative_path": "src/pages/DashboardPage.tsx",
+        "extension": ".tsx",
+        "size_bytes": 1210,
+        "kind": "code"
+      },
+      {
+        "relative_path": "src/utils/validators.ts",
+        "extension": ".ts",
+        "size_bytes": 454,
+        "kind": "code"
+      },
+      {
+        "relative_path": "tsconfig.json",
+        "extension": ".json",
+        "size_bytes": 310,
+        "kind": "config"
+      },
+      {
+        "relative_path": "vite.config.ts",
+        "extension": ".ts",
+        "size_bytes": 247,
+        "kind": "code"
+      }
+    ]
+  },
+  "dependencies": {
+    "has_package_json": true,
+    "package_name": "sample-react-testproject",
+    "package_manager": "npm",
+    "lockfiles": [
+      "package-lock.json"
+    ],
+    "scripts": {
+      "dev": "vite --port 5179",
+      "build": "vite build"
+    },
+    "dependencies": {
+      "react": "^18.3.1",
+      "react-dom": "^18.3.1"
+    },
+    "dev_dependencies": {
+      "@types/react": "^18.3.12",
+      "@types/react-dom": "^18.3.6",
+      "@vitejs/plugin-react": "^4.3.4",
+      "typescript": "^5.7.2",
+      "vite": "^6.0.3"
+    },
+    "ui_libraries": [],
+    "state_management": [],
+    "routing_libraries": [],
+    "form_libraries": [],
+    "testing_libraries": [],
+    "auth_libraries": []
+  },
+  "framework": {
+    "framework": "react",
+    "framework_version": "^18.3.1",
+    "language": "typescript",
+    "has_typescript": true,
+    "tsconfig_path": "tsconfig.json",
+    "aliases": {
+      "@": "src"
+    },
+    "build_tool": "vite",
+    "dev_command": "npm run dev",
+    "install_command": "npm install",
+    "build_command": "npm run build",
+    "test_scripts": {},
+    "default_base_url": "http://localhost:5179",
+    "backend_dir": null,
+    "backend_technology": null,
+    "backend_start_command": null,
+    "is_supported": true,
+    "unsupported_reason": null
+  },
+  "components": {
+    "components": [
+      {
+        "name": "App",
+        "file_path": "src/App.tsx",
+        "kind": "component",
+        "exported": true,
+        "has_jsx": true
+      },
+      {
+        "name": "LoginForm",
+        "file_path": "src/components/LoginForm.tsx",
+        "kind": "component",
+        "exported": true,
+        "has_jsx": true
+      }
+    ],
+    "pages": [
+      {
+        "name": "DashboardPage",
+        "file_path": "src/pages/DashboardPage.tsx",
+        "kind": "page",
+        "exported": true,
+        "has_jsx": true
+      }
+    ],
+    "hooks": [],
+    "utilities": [
+      {
+        "name": "validateEmail",
+        "file_path": "src/utils/validators.ts",
+        "kind": "utility",
+        "exported": true,
+        "has_jsx": false
+      },
+      {
+        "name": "validatePassword",
+        "file_path": "src/utils/validators.ts",
+        "kind": "utility",
+        "exported": true,
+        "has_jsx": false
+      }
+    ]
+  },
+  "routes": {
+    "routes": []
+  },
+  "apis": {
+    "service_files": [],
+    "endpoints": [],
+    "base_urls": []
+  },
+  "forms": {
+    "forms": [
+      {
+        "source_file": "src/components/LoginForm.tsx",
+        "form_library": "native",
+        "input_names": [
+          "email",
+          "password"
+        ],
+        "has_validation": true
+      },
+      {
+        "source_file": "src/pages/DashboardPage.tsx",
+        "form_library": "native",
+        "input_names": [
+          "task"
+        ],
+        "has_validation": false
+      }
+    ]
+  },
+  "microfrontend": {
+    "is_microfrontend": false,
+    "role": "standalone",
+    "plugin_type": null,
+    "config_file": null,
+    "app_name": null,
+    "remotes": {},
+    "exposes": {},
+    "shared": []
+  },
+  "active_adapters": [
+    "react",
+    "vite"
+  ],
+  "adapter_notes": [
+    "React detected: Unit/Component/Integration tests target Vitest + React Testing Library.",
+    "Vite bundler detected (default dev URL: http://localhost:5179)."
+  ],
+  "test_hints": []
+}
